@@ -2,7 +2,7 @@
 # This is the wiki page for all available parameters you can set for the transformer models
 > we will explain each parameter's function
 
-- model_type = 'bert'  # which type of transformer models (e.g., bert, roberta, xlnet, longformer, deberta, albert)
+- model_type = 'bert' **# which type of transformer models (e.g., bert, roberta, xlnet, longformer, deberta, albert)**
 - pretrained_model = 'bert-base-uncased'  # pretrained models (e.g., bert-base-uncased will download from huggingface; you can put a path linked to your pretrained model)
 - config_name = self.pretrained_model  # model config file; default to the same as pretrained_model
 - tokenizer_name = self.pretrained_model  # tokenizer info; default to the same as pretrained_model
