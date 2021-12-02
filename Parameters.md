@@ -38,3 +38,4 @@
 - use_crf = False  **# whether use CRF layer (slow the training speed but slightly improve the performance)**
 - focal_loss = True **will use focal loss to replace cross entropy loss; this is an experimental update and may not yield good results**
 - focal_loss_gamma = 2 **if you focal loss, this flag can help to set the gamma value; default at 2; may need to be tuned**
+- resume_from_model **give a model to be resume trained, must be a NER model trained previously; the new datasets must have same annotation as the old one**
